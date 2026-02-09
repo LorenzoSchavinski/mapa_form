@@ -1,0 +1,15 @@
+{
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": true,
+      "source.fixAll.dart": true,
+      "source.organizeImports": true
+    },
+    "editor.defaultFormatter": "Dart-Code.dart-code"
+  },
+  "dart.lineLength": 80,
+  "dart.enableCompletionCommitCharacters": true,
+  "editor.suggest.insertMode": "replace"
+}
