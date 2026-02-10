@@ -16,7 +16,7 @@ class PontoFormDialog extends StatefulWidget {
 class _PontoFormDialogState extends State<PontoFormDialog> {
   final _titleController = TextEditingController();
   final _descController = TextEditingController();
-  String _type = 'Ponto Fixo';
+  String _type = 'Test';
   bool _active = false;
 
   @override
@@ -59,7 +59,7 @@ class _PontoFormDialogState extends State<PontoFormDialog> {
           DropdownButton<String>(
             value: _type,
             isExpanded: true,
-            items: ['Ponto Fixo', 'Estacionamento', 'Manutenção']
+            items: ['Test', 'Parking', 'Somethnig']
                 .map(
                   (String item) =>
                       DropdownMenuItem(value: item, child: Text(item)),
